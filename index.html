@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="card">
+    <div class="card-header">
+      <div class="icon">🔐</div>
+      <h1 class="title">Área Restrita</h1>
+      <p class="subtitle">Insira suas credenciais para continuar</p>
+    </div>
+
+    <div class="fields">
+      <div class="field">
+        <label for="usuario">Nome de usuário</label>
+        <input type="text" id="usuario" placeholder="Digite o usuário" />
+        <span class="field-err" id="err-usuario"></span>
+      </div>
+      <div class="field">
+        <label for="senha">Senha</label>
+        <div class="senha-wrapper">
+          <input type="password" id="senha" placeholder="Digite a senha" />
+          <button class="toggle-senha" type="button" onclick="toggleSenha()" id="toggle-btn">👁</button>
+        </div>
+        <span class="field-err" id="err-senha"></span>
+      </div>
+    </div>
+
+    <button id="btn" onclick="verificarLogin()">Entrar</button>
+
+    <div class="result" id="result">
+      <span id="result-icon"></span>
+      <span id="result-msg"></span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
